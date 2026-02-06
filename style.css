@@ -1,0 +1,108 @@
+body {
+    font-family: sans-serif;
+    background-color: black;
+    color: #E0FFFF;
+}
+
+header{
+    background-color:#000000 ;
+    padding: 20px;
+}
+header b{
+    color:#E0FFFF;
+    font-size: 27px;
+    margin: 10px;
+    text-align: center;
+}
+
+header a{
+    font-size: 27px;
+    margin: 25px;
+    color:#4169E1;
+}
+
+h1{
+    text-align:center;
+    font-size: 60px;
+    color:	#FFA500;
+    background-color: black;
+}
+
+footer{
+    background-color: #8B4513;
+    padding: 9px;
+}
+
+footer p{
+    background-color:#FFDEAD;
+    color: 	#CD5C5C;
+    padding: 13px;
+}
+
+nav{
+    background-color: #FFA500;
+    padding: 25px;
+    font-size: 30px;
+}
+
+nav a{
+    margin: 90px;
+    text-decoration:none;
+    color: #FFA500;
+    background-color: #000000;
+    padding: 11px;
+    border-radius: 13px;
+}
+
+h1 img{
+    margin-top: 45px;
+}
+
+.produkcua{
+    background-color: #4682B4;
+    border: solid #B0C4DE 5px;
+    padding: 10px;
+    border-radius: 13px;
+}
+
+h2{
+    font-size: 38px;
+    text-align:center;
+}
+
+.cezpred{
+    font-size: 50px;
+    color: #FF4500
+}
+.cezpred p{
+    font-size: 23px;
+    color: #D2691E;
+    text-align:center;
+}
+
+.cezpred img{
+    text-align:center;
+}
+
+.rrr{
+    background-color: #4682B4;
+    border: solid #B0C4DE 5px;
+    padding: 9px;
+    border-radius: 13px;
+}
+
+.rrr p{
+    font-size: 23px;
+}
+
+.rrr a{
+    font-size: 23px;
+}
+
+.nawerh{
+    background-color: #FFA500;
+    color: #000000;
+    text-decoration:none;
+    padding: 7px;
+    border-radius: 7px;
+}
